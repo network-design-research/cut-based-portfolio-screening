@@ -1,0 +1,92 @@
+\begin{table}[!htbp]
+\caption{From scenario-flow cuts to portfolio bounds: three exact
+methods for the same design problem.}
+\label{tab:cps-method-comparison}
+\centering
+\begingroup
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabularx}{\linewidth}{@{}
+  >{\raggedright\arraybackslash}p{0.15\linewidth}
+  >{\raggedright\arraybackslash}p{0.25\linewidth}
+  >{\raggedright\arraybackslash}p{0.23\linewidth}
+  >{\raggedright\arraybackslash}X@{}}
+\toprule
+& \textbf{Pareto-oriented multicut Benders}\newline
+  \citet{mirzaei2025}
+& \textbf{Single-tree Benders}\newline
+  \citet{vaziri2025exact}
+& \textbf{CPS (Ours)} \\
+\midrule
+
+Cut operation
+& Select a tight cut:\newline
+  \(\displaystyle
+    h_\omega^*\in
+    \arg\min_{h\in\mathcal T_\omega(\bar x)} h(x^c)\).
+& Add a cut at an integer portfolio \(\bar x\) if
+  \(\bar y_\omega>F_\omega(\bar x)\).
+& Combine scenario cuts:\newline
+  \(\displaystyle
+    H_\omega(x)=\sum_j p_{\omega j}h_{\omega j}(x)\). \\
+
+\addlinespace[3pt]
+Quantity bounded
+& Scenario flow:\newline
+  \(y_\omega\le h_\omega^*(x)\).
+& Scenario flow:\newline
+  \(y_\omega\le h_\omega(x)\).
+& \textbf{Portfolio score:}\newline
+  \(J(x)\le\alpha+g^\top x\). \\
+
+\addlinespace[3pt]
+Use in search
+& Add the selected cuts to the global master and reoptimize.
+& Add violated cuts within a single search tree.
+& Bound every completion of a partial portfolio \(P\);
+  skip the branch if \(U_P\le L\) for objective certification. \\
+
+\addlinespace[3pt]
+\multicolumn{4}{@{}l@{}}{%
+  \textit{CPS branch bound}\qquad
+  \(\displaystyle
+    \max_{x\in\mathcal X(P,R)} J(x)
+    \;\le\;
+    \alpha+\sum_{a\in P}g_a+\sum_{i=1}^{r}g_{(i)}(R)
+    \;=\; U_P
+  \)} \\
+
+\addlinespace[4pt]
+Optimality certificate
+& \(U_{\mathrm{master}}\le L\).
+& \(U_{\mathrm{tree}}\le L\).
+& Complete screening with no remaining bound above \(L\),
+  or close the master gap. \\
+
+\midrule
+\multicolumn{4}{@{}l}{\textit{Performance on 200 BACI replication products}} \\[2pt]
+Median time\newline\mbox{(ms)\,\(\downarrow\)}
+& \(23.750\) & \(15.550\) & \(\mathbf{0.534}\) \\
+
+Peak memory\newline\mbox{(MiB)\,\(\downarrow\)}
+& \(183.7\) & \(179.5\) & \(\mathbf{165.4}\) \\
+\bottomrule
+\end{tabularx}
+
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize
+The Benders implementations adapt the cited methods to the same
+portfolio problem. All three methods certified all 200 optima.
+\(\mathcal T_\omega(\bar x)\) is the set of candidate cuts tight at
+\(\bar x\), and \(x^c\) is the fractional reference point.
+\(\mathcal X(P,R)\) contains the completions of \(P\) using the
+remaining actions \(R\). The last sum in \(U_P\) takes the \(r\)
+largest coefficients in \(R\), one for each open slot.
+\(L\) is the best feasible score found. Peak memory is measured
+over the full batch.
+\end{minipage}
+\endgroup
+\end{table}

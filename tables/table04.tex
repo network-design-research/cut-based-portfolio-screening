@@ -1,0 +1,55 @@
+\begin{table}[!htbp]
+\caption{Baseline models used in the partner-selection comparison}
+\label{tab:methods}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{
+  @{}>{\raggedright\arraybackslash}p{0.37\linewidth}
+     >{\raggedright\arraybackslash}X@{}}
+\toprule
+Baseline model and source & Portfolio selection criterion \\
+\midrule
+Partitioned CVaR \citep{lee2025partition}
+  & Group scenarios by the number of unavailable first-leg links.
+    Penalize the largest delivery shortfalls within each group. \\
+
+Minimax regret \citep{karimi2025}
+  & In each scenario, measure how much throughput a portfolio loses
+    relative to the best three partners for that scenario.
+    Select the portfolio with the smallest worst-case loss. \\
+
+Type-1 Wasserstein \citep{agra2025,li2026}
+  & Maximize worst-case mean throughput when probability can shift
+    between observed availability patterns subject to a transport
+    budget of 0.05. \\
+
+Support maximin \citep{dai2026}
+  & Select the portfolio with the highest minimum throughput across
+    the availability patterns observed in training. \\
+
+Conditional total variation \citep{huang2026}
+  & Separate scenarios according to whether the first-leg link with
+    the highest training capacity is available. Allow probabilities
+    to vary within each group up to a total variation radius of 0.10. \\
+
+One-flip Wasserstein \citep{zhang2026}
+  & Evaluate each portfolio under adverse probability shifts.
+    Allow a shift between two observed patterns only if they differ
+    in the availability of at most one first-leg link. \\
+
+Robust satisficing \citep{ding2026}
+  & Set the throughput target at 95\% of the highest mean throughput
+    attainable on the training data. Select the portfolio with the
+    lowest fragility relative to that target. \\
+\bottomrule
+\end{tabularx}
+
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize
+For each market, CPS and all seven baselines select three partners
+from the same candidate set using 2015--2020 data. The selected
+partners remain fixed throughout the 2021--2024 evaluation period.
+\end{minipage}
+\end{table}

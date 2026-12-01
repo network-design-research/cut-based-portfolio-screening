@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+\caption{Effect of screening by upgrade complementarity and scenario conflict.}
+\label{tab:cps-screen-structure}
+\centering\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+\multicolumn{2}{c}{Network structure}
+& \multicolumn{3}{c}{Median runtime (ms) $\downarrow$}
+& \multicolumn{2}{c}{Screening effect} \\
+\cmidrule(lr){1-2}\cmidrule(lr){3-5}\cmidrule(l){6-7}
+Complementarity & Conflict & \shortstack[r]{Explicit\\master} & NoScreen & \textbf{CPS (Ours)}
+& \shortstack[r]{Speedup vs.\\NoScreen $\uparrow$} & \shortstack[r]{No master\\solve $\uparrow$} \\
+\midrule
+Low  & Low  & \textbf{16.0} & 39.0  & \textbf{16.0} & $2.50\times$  & 10/10 \\
+Low  & High & \textbf{16.0} & 476.5 & 31.0          & $15.37\times$ & 10/10 \\
+High & Low  & \textbf{16.0} & 31.0  & \textbf{16.0} & $1.47\times$  & 10/10 \\
+High & High & \textbf{31.0} & 47.0  & \textbf{31.0} & $1.27\times$  & 10/10 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+Each cell contains ten matched networks. Under high complementarity,
+separate actions are needed to upgrade the two links of a channel.
+Conflict varies which actions are favored across scenarios. ExplicitMaster
+solves the integer master explicitly. Speedup compares CPS with NoScreen
+using instance-wise time ratios. The final column counts CPS certificates
+obtained without an integer master solve. All methods certified all 40
+optima. Bold runtimes identify row minima at the displayed precision.
+\end{minipage}
+\end{table}

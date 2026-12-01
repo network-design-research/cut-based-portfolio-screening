@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\caption{Holdout service and selection time of CPS and seven portfolio rules.}\label{tab:cps-policy-rules}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+ & \multicolumn{2}{c}{BACI: 200 products} & \multicolumn{2}{c}{Comtrade: one market}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Selection rule (source year) & \shortstack[r]{Service\\(\%) $\uparrow$} & \shortstack[r]{Time\\(ms) $\downarrow$} & \shortstack[r]{Service\\(\%) $\uparrow$} & \shortstack[r]{Time\\(ms) $\downarrow$}\\ \midrule
+\textbf{CPS (Ours)} & 75.830 & \textbf{0.477} & \textbf{73.007} & \textbf{0.496} \\
+Partitioned CVaR (2025) & 75.832 & 3.358 & \textbf{73.007} & 3.421 \\
+Minimax regret (2025) & 75.263 & 1.353 & 71.112 & 1.543 \\
+Type-1 Wasserstein (2025, 2026) & 75.830 & 112.328 & \textbf{73.007} & 117.185 \\
+Support maximin (2026) & 73.921 & 0.969 & 70.904 & 1.098 \\
+Conditional total variation (2026) & 75.743 & 7.379 & \textbf{73.007} & 7.787 \\
+One-flip Wasserstein (2026) & \textbf{75.835} & 3.042 & \textbf{73.007} & 3.015 \\
+Robust satisficing (2026) & 75.543 & 11.784 & \textbf{73.007} & 24.052 \\
+\bottomrule\end{tabular*}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+All rules select three partners on 2015--2020 data. Service is evaluated in 2021--2024. BACI weights products equally; time is the median across products. Comtrade is one aggregate market; time is the median of seven warm calls. The 2024 Comtrade file lacks the Viet Nam--U.S. export observation. Bold denotes the best result within each column, including ties.
+\end{minipage}\end{table}

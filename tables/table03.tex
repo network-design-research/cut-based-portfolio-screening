@@ -1,0 +1,42 @@
+\begin{table}[!htbp]
+\caption{Matched inputs, comparison units and performance measures.}
+\label{tab:fair-protocol}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.22\linewidth}>{\raggedright\arraybackslash}p{.36\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Comparison & What is held fixed & What is compared\\ \midrule
+Exact solvers\newline Section~4.2
+& Same 200 replication products, capacities, three slots and 512 draws. All maximize (3) with $\lambda=0.15$, $k=103$.
+& Check against enumeration (solver gap tolerance $10^{-7}$ in target-normalized units for SCIP). Tied portfolios may differ.\\
+\addlinespace
+Screening ablation\newline Section~4.3
+& Same trade objective and inputs. Networks: matched seeds and starts; 600 s per layered run, 900 s per factorial run. CPS and NoScreen share LP guidance.
+& Vary only the screening bound in trade. On networks, record time to certificate and whether an integer master is needed.\\
+\addlinespace
+Policy rules\newline Section~4.4
+& Same eligible partners, three slots, training years and 512 training draws for scenario-based rules. Portfolios stay fixed through holdout.
+& Selection time and realized service. Use the same annual target for all rules; average over years, then equally over BACI products.\\
+\addlinespace
+Disruption stress\newline Section~4.5
+& Same frozen CPS portfolio and annual network per product--year; 8,192 draws per setting; shortfall weight 0.15.
+& Independent-outage score minus common-shock score at 17 mean availability levels (10\% to 90\%); pointwise 95\% intervals.\\
+\addlinespace
+External coverage\newline Section~4.5
+& Same main-cohort products, frozen portfolios and eligible partners. No refitting on Comtrade or TiVA.
+& Normalize support by the best eligible triple. Paired coverage difference; 97.5\% interval per source.\\
+\midrule
+Trade timing
+& One numerical thread. Include method-specific setup; exclude common input preparation, file reads and holdout scoring.
+& BACI: median product time; paired ratios within products. Comtrade: median of seven timed calls on one market after one warm-up.\\
+\addlinespace
+Trade memory
+& Separate method processes; sample resident set size (RSS) every 2 ms and at workload boundaries.
+& Policy profiles report increases above startup; the exact-solver comparison reports the absolute peak over a product batch.\\
+\bottomrule
+\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+Trade runs: Intel Core i7-11800H, Windows 10, Python 3.12.7, NumPy 2.1.1,
+SciPy 1.15.1 and PySCIPOpt 6.0.0. Intervals use 10,000 paired
+product-bootstrap draws, retaining each sampled product's available years together.
+\end{minipage}
+\end{table}

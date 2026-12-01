@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\caption{The three public trade databases and their roles.}
+\label{tab:datasets}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.21\linewidth}>{\raggedright\arraybackslash}p{.37\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Database & Unit and years used & Role in this study\\ \midrule
+CEPII BACI\newline (CEPII, \citeyear{cepii2026baci})
+& Bilateral trade by HS6 product (HS2012, release 202601). Rank on 2012--2017; fit on 2015--2020; evaluate on 2021--2024.
+& Ranks 1--200: compare frozen portfolios and test disruption risk. Ranks 201--400: replicate exact solves. Both cohorts: screening ablation.\\
+\addlinespace
+UN Comtrade\newline (UNSD, \citeyear{uncomtrade2026})
+& Annual bilateral merchandise exports, all products combined. Fit on 2015--2020; evaluate on 2021--2024.
+& Compare policies on one separately fitted market. Also measure two-leg trade support for partners selected on BACI.\\
+\addlinespace
+OECD TiVA\newline (OECD, \citeyear{oecd2026tiva})
+& Partner-origin value added in U.S. gross imports, 2021--2022 (2025 edition, v1.1).
+& External value-added coverage only: score the main cohort's frozen partners without refitting.\\
+\bottomrule
+\end{tabularx}
+\end{table}

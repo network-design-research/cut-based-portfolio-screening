@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\caption{Time to certify optimality on matched networks of increasing size.}
+\label{tab:cps-screen-time}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Median runtime (ms) $\downarrow$}
+& \multicolumn{2}{c}{Screening effect} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+$(m,B,N)$ & Fused & NoScreen & \textbf{CPS (Ours)}
+& \shortstack[r]{Speedup vs.\\NoScreen $\uparrow$} & \shortstack[r]{No master\\solve $\uparrow$} \\
+\midrule
+$(18,4,24)$ & 3,578.5 & 1,945.5 & \textbf{93.5}  & $21.99\times$ & 10/10 \\
+$(22,5,32)$ & 2,898.5 & 1,445.0 & \textbf{101.5} & $14.34\times$ & 9/10 \\
+$(26,6,48)$ & 3,367.0 & 1,421.5 & \textbf{187.5} & $2.40\times$  & 6/10 \\
+$(30,8,64)$ & 999.5   & 742.5   & \textbf{430.0} & $1.01\times$  & 4/10 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+$m$, $B$, and $N$ denote candidate actions, selection budget, and scenarios.
+Each row contains ten matched instances. Fused uses a multicut Benders master.
+NoScreen and CPS use the same LP guidance and initial portfolio; only CPS
+screens portfolios. Speedup is the median of the paired ratios
+$T_{\mathrm{NoScreen}}/T_{\mathrm{CPS}}$. The final column counts instances
+that CPS certified without an integer master solve. All three methods
+certified all 40 optima.
+\end{minipage}
+\end{table}

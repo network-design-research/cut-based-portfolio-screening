@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\caption{Cost of certifying optimal three-partner portfolios on the
+BACI replication cohort (200 products, ranks 201--400)}
+\label{tab:rep}\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Solver & \shortstack[r]{Certified\\$\uparrow$} & \shortstack[r]{Time\\(ms) $\downarrow$} & \shortstack[r]{Relative time\\(CPS $=1$) $\downarrow$} & \shortstack[r]{Peak RSS\\(MiB) $\downarrow$}\\ \midrule
+\textbf{CPS (Ours)} & 200/200 & \textbf{0.534} & 1.00 & \textbf{165.4} \\
+Single-tree Benders & 200/200 & 15.550 & 28.41 & 179.5 \\
+Extensive-form MILP & 200/200 & 23.289 & 43.74 & 185.0 \\
+Pareto-oriented multicut & 200/200 & 23.750 & 43.50 & 183.7 \\
+Scenario-cluster Benders & 200/200 & 27.310 & 50.36 & 185.1 \\
+\bottomrule\end{tabular*}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+Time is the median solve time across products. The time ratio is the median
+of solver time divided by CPS time on the same product; values above one
+favor CPS. RSS is the sampled peak of a separate process for each solver
+over its entire 200-product batch. SCIP certification uses a target-normalized
+gap tolerance of $10^{-7}$. All objectives are checked against enumeration.
+\end{minipage}\end{table}

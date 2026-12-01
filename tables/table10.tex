@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\caption{Risk-adjusted service of frozen BACI portfolios under simulated disruption shifts.}
+\label{tab:ood}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Mean score $\uparrow$} & \\
+\cmidrule(lr){3-4}
+\shortstack[l]{Mean link\\availability} & Outages & CPS (Ours) &
+\shortstack[r]{Expected\\capacity} & \shortstack[r]{Paired difference\\{}[95\% CI]}\\
+\midrule
+50\% & Independent  & \textbf{61.410} & 60.921 & $+0.489\ [0.276,\,0.722]$\\
+     & Common shock & \textbf{61.128} & 60.659 & $+0.468\ [0.265,\,0.694]$\\
+\addlinespace
+75\% & Independent  & \textbf{67.218} & 66.596 & $+0.623\ [0.350,\,0.928]$\\
+     & Common shock & \textbf{67.008} & 66.398 & $+0.610\ [0.344,\,0.910]$\\
+\addlinespace
+90\% & Independent  & \textbf{70.345} & 69.680 & $+0.665\ [0.375,\,1.004]$\\
+     & Common shock & \textbf{70.317} & 69.654 & $+0.663\ [0.375,\,1.001]$\\
+\bottomrule
+\end{tabular*}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+Score: $100(\text{mean service}-0.15\times\text{mean tail shortfall})$,
+with service expressed as a fraction of the annual target and the tail
+comprising the worst $\lceil0.2\times8{,}192\rceil$ draws.
+Scores are averaged first over the
+four years, then over products. Differences (CPS minus expected
+capacity) use unrounded scores. Intervals are pointwise percentile
+intervals from 10,000 paired product-bootstrap resamples, retaining
+all four years of each product.
+\end{minipage}
+\end{table}

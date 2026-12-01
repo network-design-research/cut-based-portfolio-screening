@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\caption{Exact portfolio evaluations under alternative screening rules on BACI.}
+\label{tab:cps-trade-screen}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Main cohort ($n=200$)}
+& \multicolumn{2}{c}{Replication cohort ($n=200$)} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Screening rule & \shortstack[r]{Exact evals.\\$\downarrow$} & \shortstack[r]{Skipped\\(\%) $\uparrow$}
+              & \shortstack[r]{Exact evals.\\$\downarrow$} & \shortstack[r]{Skipped\\(\%) $\uparrow$} \\
+\midrule
+No screening (enumeration) & 43,735 & 0.00 & 43,426 & 0.00 \\
+Without service cap        & 4,805 & 89.01 & 5,012 & 88.46 \\
+Without tail-shortfall term & 14,626 & 66.56 & 15,211 & 64.97 \\
+\textbf{CPS (Ours)} & \textbf{4,369} & \textbf{90.01}
+                    & \textbf{4,709} & \textbf{89.16} \\
+\bottomrule
+\end{tabular*}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize
+Counts are totals across products in each cohort. Skipped is the percentage
+of feasible portfolios not evaluated exactly. The variants change only the
+screening bound; all use the same objective. CPS returns the same three
+partners as enumeration for every product in both cohorts.
+\end{minipage}
+\end{table}
