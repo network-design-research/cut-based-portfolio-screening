@@ -1,0 +1,36 @@
+{
+ "id": "factorial-510005-01-NoScreen",
+ "block": "factorial",
+ "seed": 510005,
+ "params": {},
+ "arm": "NoScreen",
+ "limit": 900,
+ "barrier": false,
+ "conflict": true,
+ "result": {
+  "status": "CERTIFIED",
+  "objective": 22.5,
+  "upper_bound": 22.50000001,
+  "gap_pct": 4.4444448121794267e-08,
+  "policy": [
+   2,
+   3,
+   6,
+   11
+  ],
+  "cut_rows": 24,
+  "flow_calls": 40,
+  "master_solves": 1,
+  "proof": "SCIP",
+  "lp_rounds": 3,
+  "lp_s": 0.016566299978876486,
+  "pool_s": 0.0,
+  "pool_nodes": 0,
+  "pool_size": null,
+  "candidate_evals": 3
+ },
+ "elapsed_s": 0.21899999999732245,
+ "enumerated": null,
+ "reference": null,
+ "supports_checked": 0
+}
