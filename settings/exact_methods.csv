@@ -1,0 +1,7 @@
+record_id,method,implementation,methodological_reference
+Budget,CPS,code/trade.py and code/cps_core.py,This study
+FULL,Extensive-form MILP,code/trade_ip.py,Deterministic equivalent with one row group per distinct pattern and empirical frequencies
+B9,Single-tree Benders,code/trade_ip.py and code/solver_models.py,Vaziri et al. 2025; 10.1287/ijoc.2023.0286
+B8,Pareto-oriented multicut Benders,code/trade_ip.py and code/solver_models.py,Magnanti and Wong 1981; 10.1287/opre.29.3.464; Mirzaei et al. 2025; 10.1016/j.cie.2025.111234
+B10,Clustered Benders,code/trade_ip.py and code/solver_models.py,Wu et al. 2026; 10.1016/j.cor.2025.107316
+ENUM,Direct enumeration,tools/paired_enumeration.py and code/trade.py,All feasible triples with an independent objective evaluator

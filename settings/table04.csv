@@ -1,0 +1,8 @@
+method,implementation_id,adaptation,source_doi
+Partitioned CVaR,b1_partitioned_cvar,Partition scenarios by failed first-leg count and penalize within-group tail shortfalls,10.1007/s10479-025-06617-5
+Minimax regret,b2_minimax_regret,Minimize maximum loss against the scenario-specific best triple,10.1016/j.compchemeng.2025.109267
+Type-1 Wasserstein,b3_wasserstein,Worst mean with transport budget 0.05 on observed availability patterns,10.1016/j.cor.2025.107142;10.1016/j.ijpe.2026.110160
+Support maximin,b5_support_maximin,Maximize minimum throughput across observed training patterns,10.1016/j.ijpe.2026.110060
+Conditional total variation,b7_conditional_tv,Condition on availability of the largest first leg by training capacity; within-group radius 0.10,10.1016/j.omega.2026.103609
+One-flip Wasserstein,b11_winf_one_flip,Permit transport only between observed states differing on at most one first leg,10.1177/10591478261469015
+Robust satisficing,b12_robust_satisficing,Minimize fragility at 95% of the best empirical mean,10.1016/j.orl.2026.107408
