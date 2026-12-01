@@ -1,0 +1,3 @@
+-r requirements.txt
+PySCIPOpt==6.0.0
+scikit-learn==1.6.1
