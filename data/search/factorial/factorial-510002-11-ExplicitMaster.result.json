@@ -1,0 +1,28 @@
+{
+ "id": "factorial-510002-11-ExplicitMaster",
+ "block": "factorial",
+ "seed": 510002,
+ "params": {},
+ "arm": "ExplicitMaster",
+ "limit": 900,
+ "barrier": true,
+ "conflict": true,
+ "result": {
+  "status": "CERTIFIED",
+  "objective": 22.5,
+  "upper_bound": 22.5,
+  "policy": [
+   0,
+   3,
+   4,
+   6
+  ],
+  "iterations": 5,
+  "candidate_evals": 5,
+  "proof": "explicit integer master"
+ },
+ "elapsed_s": 0.03199999999196734,
+ "enumerated": null,
+ "reference": null,
+ "supports_checked": 0
+}

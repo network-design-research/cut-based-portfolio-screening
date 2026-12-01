@@ -1,0 +1,36 @@
+{
+ "id": "factorial-510002-00-CPS",
+ "block": "factorial",
+ "seed": 510002,
+ "params": {},
+ "arm": "CPS",
+ "limit": 900,
+ "barrier": false,
+ "conflict": false,
+ "result": {
+  "status": "CERTIFIED",
+  "objective": 30.0,
+  "upper_bound": 30.0,
+  "gap_pct": 0.0,
+  "policy": [
+   0,
+   1,
+   5,
+   8
+  ],
+  "cut_rows": 16,
+  "flow_calls": 24,
+  "master_solves": 0,
+  "proof": "budget",
+  "lp_rounds": 1,
+  "lp_s": 0.00544419999641832,
+  "pool_s": 0.0013335999828996137,
+  "pool_nodes": 715,
+  "pool_size": 495,
+  "candidate_evals": 2
+ },
+ "elapsed_s": 0.031000000002677552,
+ "enumerated": 495,
+ "reference": 30.0,
+ "supports_checked": 1
+}
