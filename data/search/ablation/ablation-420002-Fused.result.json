@@ -1,0 +1,34 @@
+{
+ "id": "ablation-420002-Fused",
+ "block": "ablation",
+ "seed": 420002,
+ "params": {
+  "actions": 22,
+  "budget": 5,
+  "scenarios": 32,
+  "width": 10,
+  "density": 0.27
+ },
+ "arm": "Fused",
+ "limit": 600,
+ "result": {
+  "status": "CERTIFIED",
+  "objective": 70.34375,
+  "upper_bound": 70.34375001,
+  "gap_pct": 1.4215895117869537e-08,
+  "policy": [
+   0,
+   3,
+   9,
+   11,
+   21
+  ],
+  "cut_rows": 104,
+  "flow_calls": 192,
+  "master_solves": 6
+ },
+ "elapsed_s": 4.0,
+ "enumerated": null,
+ "reference": null,
+ "supports_checked": 0
+}

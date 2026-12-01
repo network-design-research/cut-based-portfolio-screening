@@ -1,0 +1,40 @@
+{
+ "id": "ablation-410007-NoScreen",
+ "block": "ablation",
+ "seed": 410007,
+ "params": {
+  "actions": 18,
+  "budget": 4,
+  "scenarios": 24,
+  "width": 8,
+  "density": 0.3
+ },
+ "arm": "NoScreen",
+ "limit": 600,
+ "result": {
+  "status": "CERTIFIED",
+  "objective": 58.91666666666667,
+  "upper_bound": 58.91666667666666,
+  "gap_pct": 1.6973103168117103e-08,
+  "policy": [
+   0,
+   2,
+   10,
+   14
+  ],
+  "cut_rows": 111,
+  "flow_calls": 240,
+  "master_solves": 5,
+  "proof": "SCIP",
+  "lp_rounds": 6,
+  "lp_s": 0.04406359999848064,
+  "pool_s": 0.0,
+  "pool_nodes": 0,
+  "pool_size": null,
+  "candidate_evals": 5
+ },
+ "elapsed_s": 3.8589999999967404,
+ "enumerated": null,
+ "reference": null,
+ "supports_checked": 0
+}
