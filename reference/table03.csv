@@ -1,0 +1,8 @@
+comparison,matched_inputs,measurement
+Exact solvers,200 replication products; three slots; 512 draws; shortfall weight 0.15; tail size 103,Enumeration optimum; SCIP tolerance 1e-7 in target-normalized units
+Screening ablation,Identical trade objective; matched network seeds and starts; 600 s layered and 900 s factorial; same LP guidance for CPS and NoScreen,Exact evaluations; time to certificate; no-master certificates
+Policy rules,Same candidates and training years; three slots; same 512 draws for scenario methods; freeze through holdout,Service relative to the same annual target; average over years then products
+Disruption stress,Frozen partners and annual capacities; 8192 draws; weight 0.15,Independent and common shocks at 17 levels; pointwise paired intervals
+External coverage,Frozen candidates and partners; no refitting,Normalize by best eligible triple within product and source year; 97.5% paired interval per source
+Trade timing,One numerical thread; include method setup; exclude file reads and common preparation,BACI median product time and paired ratios; Comtrade seven calls after one warm-up
+Trade memory,Separate processes; RSS sampled every 2 ms and at boundaries,Policy profiles: increase above start; exact solvers: absolute batch peak

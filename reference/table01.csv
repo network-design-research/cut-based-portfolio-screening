@@ -1,0 +1,4 @@
+method,median_ms_per_product,batch_peak_mib
+Pareto-oriented multicut Benders,23.74975,183.65234375
+Single-tree Benders,15.549949999999999,179.48046875
+CPS,0.53355,165.3828125

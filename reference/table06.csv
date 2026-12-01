@@ -1,0 +1,9 @@
+cohort,bound,feasible,evaluated,skipped_pct
+primary,no_filter,43735,43735,0.0
+primary,no_cap,43735,4805,89.0133760146336
+primary,no_tail,43735,14626,66.55767691780039
+primary,full,43735,4369,90.01028924202583
+replication,no_filter,43426,43426,0.0
+replication,no_cap,43426,5012,88.45852714963385
+replication,no_tail,43426,15211,64.97259706166813
+replication,full,43426,4709,89.1562658315295
