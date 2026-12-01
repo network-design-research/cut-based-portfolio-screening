@@ -1,0 +1,44 @@
+{
+ "id": "ablation-440000-CPS",
+ "block": "ablation",
+ "seed": 440000,
+ "params": {
+  "actions": 30,
+  "budget": 8,
+  "scenarios": 64,
+  "width": 16,
+  "density": 0.21
+ },
+ "arm": "CPS",
+ "limit": 600,
+ "result": {
+  "status": "CERTIFIED",
+  "objective": 154.25360576923077,
+  "upper_bound": 154.25360577923078,
+  "gap_pct": 6.482835770977994e-09,
+  "policy": [
+   0,
+   2,
+   7,
+   8,
+   14,
+   21,
+   25,
+   28
+  ],
+  "cut_rows": 138,
+  "flow_calls": 448,
+  "master_solves": 2,
+  "proof": "SCIP",
+  "lp_rounds": 6,
+  "lp_s": 0.11887659996864386,
+  "pool_s": 0.005601800003205426,
+  "pool_nodes": 6739,
+  "pool_size": null,
+  "candidate_evals": 5
+ },
+ "elapsed_s": 0.8279999999940628,
+ "enumerated": null,
+ "reference": null,
+ "supports_checked": 0
+}
