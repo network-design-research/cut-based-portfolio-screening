@@ -1,4 +1,0 @@
-database,unit,edition,years,role
-CEPII BACI,HS6 bilateral product trade,HS2012 V202601,2012-2017 ranking; 2015-2020 fitting; 2021-2024 holdout,Ranks 1-200 for frozen policy comparisons and disruption tests; ranks 201-400 for exact solvers; both cohorts for screening
-UN Comtrade,annual aggregate bilateral exports,all merchandise,2015-2020 fitting; 2021-2024 holdout,One separately fitted aggregate market and external two-leg coverage of frozen BACI partners
-OECD TiVA,partner-origin value added in US gross imports,2025 edition v1.1,2021-2022,External coverage only; no refitting
