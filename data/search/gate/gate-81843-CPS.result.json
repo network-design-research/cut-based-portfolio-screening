@@ -1,0 +1,39 @@
+{
+ "id": "gate-81843-CPS",
+ "block": "gate",
+ "seed": 81843,
+ "params": {
+  "actions": 9,
+  "budget": 3,
+  "scenarios": 7,
+  "width": 4,
+  "density": 0.5
+ },
+ "arm": "CPS",
+ "limit": 60,
+ "result": {
+  "status": "CERTIFIED",
+  "objective": 25.785714285714285,
+  "upper_bound": 25.785714285714285,
+  "gap_pct": 0.0,
+  "policy": [
+   0,
+   6,
+   7
+  ],
+  "cut_rows": 18,
+  "flow_calls": 21,
+  "master_solves": 0,
+  "proof": "budget",
+  "lp_rounds": 1,
+  "lp_s": 0.0046652000019093975,
+  "pool_s": 0.0003915999986929819,
+  "pool_nodes": 120,
+  "pool_size": 84,
+  "candidate_evals": 2
+ },
+ "elapsed_s": 0.01600000000325963,
+ "enumerated": 84,
+ "reference": 25.785714285714285,
+ "supports_checked": 1
+}
