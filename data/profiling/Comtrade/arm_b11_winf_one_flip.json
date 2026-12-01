@@ -1,0 +1,28 @@
+{
+  "arm": "b11_winf_one_flip",
+  "method": "One-flip Wasserstein",
+  "partners": [
+    392,
+    276,
+    410
+  ],
+  "training_objective": 4.712267591016604,
+  "exact_certificate": null,
+  "enumerated_optimum": 4.712267591016604,
+  "exact_evaluations": null,
+  "seven_times_ms": [
+    3.3074,
+    3.405,
+    3.0146,
+    3.3472,
+    2.8682,
+    2.5815,
+    2.5691
+  ],
+  "median_ms": 3.0146,
+  "starting_RSS_MiB": 142.109375,
+  "peak_RSS_MiB": 144.47265625,
+  "input_sha256": "2a311c26feb0e146850322951a537bd21cfbbb3d0cfe0af0d2a7c9b7dcb2bb4d",
+  "code_sha256": "8aabb48442b4b177c6866d6dd127099e0c6f1a096505de824ca4885e561b71e1",
+  "pid": 32680
+}

@@ -1,0 +1,28 @@
+{
+  "arm": "b1_partitioned_cvar",
+  "method": "Partitioned CVaR",
+  "partners": [
+    392,
+    276,
+    410
+  ],
+  "training_objective": 4.712267591016604,
+  "exact_certificate": null,
+  "enumerated_optimum": 4.712267591016604,
+  "exact_evaluations": null,
+  "seven_times_ms": [
+    3.477,
+    3.4206,
+    2.8967,
+    3.0529,
+    3.084,
+    4.9979,
+    4.2286
+  ],
+  "median_ms": 3.4206,
+  "starting_RSS_MiB": 141.72265625,
+  "peak_RSS_MiB": 145.23828125,
+  "input_sha256": "2a311c26feb0e146850322951a537bd21cfbbb3d0cfe0af0d2a7c9b7dcb2bb4d",
+  "code_sha256": "8aabb48442b4b177c6866d6dd127099e0c6f1a096505de824ca4885e561b71e1",
+  "pid": 17048
+}

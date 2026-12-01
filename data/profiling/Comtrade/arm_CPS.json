@@ -1,0 +1,28 @@
+{
+  "arm": "CPS",
+  "method": "CPS (Ours)",
+  "partners": [
+    392,
+    276,
+    410
+  ],
+  "training_objective": 4.712267591016604,
+  "exact_certificate": true,
+  "enumerated_optimum": 4.712267591016604,
+  "exact_evaluations": 1,
+  "seven_times_ms": [
+    0.5094,
+    0.4898,
+    0.5201,
+    0.6688,
+    0.4962,
+    0.4806,
+    0.4755
+  ],
+  "median_ms": 0.4962,
+  "starting_RSS_MiB": 142.24609375,
+  "peak_RSS_MiB": 142.41796875,
+  "input_sha256": "2a311c26feb0e146850322951a537bd21cfbbb3d0cfe0af0d2a7c9b7dcb2bb4d",
+  "code_sha256": "8aabb48442b4b177c6866d6dd127099e0c6f1a096505de824ca4885e561b71e1",
+  "pid": 1888
+}

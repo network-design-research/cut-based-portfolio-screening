@@ -1,0 +1,28 @@
+{
+  "arm": "b7_conditional_tv",
+  "method": "Conditional total variation",
+  "partners": [
+    392,
+    276,
+    410
+  ],
+  "training_objective": 4.712267591016604,
+  "exact_certificate": null,
+  "enumerated_optimum": 4.712267591016604,
+  "exact_evaluations": null,
+  "seven_times_ms": [
+    8.4966,
+    7.6883,
+    7.7388,
+    7.7045,
+    7.8323,
+    7.7873,
+    8.2287
+  ],
+  "median_ms": 7.7873,
+  "starting_RSS_MiB": 142.0390625,
+  "peak_RSS_MiB": 146.203125,
+  "input_sha256": "2a311c26feb0e146850322951a537bd21cfbbb3d0cfe0af0d2a7c9b7dcb2bb4d",
+  "code_sha256": "8aabb48442b4b177c6866d6dd127099e0c6f1a096505de824ca4885e561b71e1",
+  "pid": 30724
+}

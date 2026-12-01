@@ -1,0 +1,94 @@
+{
+  "training_raw": {
+    "2015": {
+      "file": "TradeData_2015.csv",
+      "sha256": "fb403bb97426ed9f9eaf81de55d96c959f117471189db684e1a39a6cec0120c5",
+      "raw_rows": 24069,
+      "retained_bilateral_rows": 23631
+    },
+    "2016": {
+      "file": "TradeData_2016.csv",
+      "sha256": "bf14af4fa52aeb6052fcfbd649a9a0aad05de6dc46a4670640b429c4cc1f833e",
+      "raw_rows": 24555,
+      "retained_bilateral_rows": 24104
+    },
+    "2017": {
+      "file": "TradeData_2017.csv",
+      "sha256": "674c79aa8441113d47c1f7d7a8b36605d5ad654d73cd015b44506864b8f65485",
+      "raw_rows": 24741,
+      "retained_bilateral_rows": 24303
+    },
+    "2018": {
+      "file": "TradeData_2018.csv",
+      "sha256": "908040b7b721d7d93ac3b83a8584fffe5567a1044be287f47b1ac5951ead1409",
+      "raw_rows": 24597,
+      "retained_bilateral_rows": 24162
+    },
+    "2019": {
+      "file": "TradeData_2019.csv",
+      "sha256": "fd3dd6938f3e77f85ec7e17bdec8259699f218069dac58204b9aafbc15146fb4",
+      "raw_rows": 24470,
+      "retained_bilateral_rows": 24045
+    },
+    "2020": {
+      "file": "TradeData_2020.csv",
+      "sha256": "1ada5225dc1efd39217be3f12b61ad1a27c035031a815e0f9cbff487e74d4d0c",
+      "raw_rows": 23671,
+      "retained_bilateral_rows": 23254
+    }
+  },
+  "candidate_codes": [
+    484,
+    124,
+    344,
+    392,
+    276,
+    410,
+    704,
+    826,
+    699,
+    528,
+    490,
+    702
+  ],
+  "candidate_iso": [
+    "MEX",
+    "CAN",
+    "HKG",
+    "JPN",
+    "DEU",
+    "KOR",
+    "VNM",
+    "GBR",
+    "IND",
+    "NLD",
+    "S19",
+    "SGP"
+  ],
+  "draws": 512,
+  "unique_draws": 156,
+  "triples": 220,
+  "seed": 2026072501,
+  "input_sha256": "2a311c26feb0e146850322951a537bd21cfbbb3d0cfe0af0d2a7c9b7dcb2bb4d",
+  "code_sha256": {
+    "solve.py": "50448a3cd48bf3c4c428116dd7d00fd53ba9b721900bd934625c04e89b34d123",
+    "other_solvers.py": "2ad863e9cf8af8c9d718b972015fc542031dc0379a69ae8e59ce508718eb3a06",
+    "policy_kernel.py": "ca1d145af3746f4384b4621d29b2cd1a74f09b47fdc6bf725a95e807601830e4",
+    "real_relation_flow_backtest_v1.py": "9e64dabdc52f6052864e5b33757e40912f79622e426602163d6e231127c673a1",
+    "model.py": "b592e64e600c3aaa309b1dfe89a7fba930e917d192ea763b9f8d8c8ac347e42c"
+  },
+  "protocol_sha256": "38cb606e2e55e0d2637cec89718fcbcac978f8a74b7f71560c42c6076d1554bb",
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020
+  ],
+  "units": "reported bilateral USD, normalized consistently within the network",
+  "python": "3.12.7",
+  "numpy": "2.1.1",
+  "scipy": "1.15.1",
+  "platform": "Windows-10-10.0.19045-SP0"
+}

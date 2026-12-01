@@ -1,0 +1,28 @@
+{
+  "arm": "b5_support_maximin",
+  "method": "Support maximin",
+  "partners": [
+    392,
+    410,
+    826
+  ],
+  "training_objective": 4.625287297162358,
+  "exact_certificate": null,
+  "enumerated_optimum": 4.712267591016604,
+  "exact_evaluations": null,
+  "seven_times_ms": [
+    1.1514,
+    1.0978,
+    1.0662,
+    1.1811,
+    1.1159,
+    0.9998,
+    0.9954
+  ],
+  "median_ms": 1.0978,
+  "starting_RSS_MiB": 141.95703125,
+  "peak_RSS_MiB": 143.77734375,
+  "input_sha256": "2a311c26feb0e146850322951a537bd21cfbbb3d0cfe0af0d2a7c9b7dcb2bb4d",
+  "code_sha256": "8aabb48442b4b177c6866d6dd127099e0c6f1a096505de824ca4885e561b71e1",
+  "pid": 25152
+}

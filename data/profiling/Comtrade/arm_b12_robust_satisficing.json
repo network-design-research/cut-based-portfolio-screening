@@ -1,0 +1,28 @@
+{
+  "arm": "b12_robust_satisficing",
+  "method": "Robust satisficing",
+  "partners": [
+    392,
+    276,
+    410
+  ],
+  "training_objective": 4.712267591016604,
+  "exact_certificate": null,
+  "enumerated_optimum": 4.712267591016604,
+  "exact_evaluations": null,
+  "seven_times_ms": [
+    22.5037,
+    24.0871,
+    23.324,
+    24.0522,
+    25.4662,
+    23.4626,
+    25.7948
+  ],
+  "median_ms": 24.0522,
+  "starting_RSS_MiB": 142.109375,
+  "peak_RSS_MiB": 144.375,
+  "input_sha256": "2a311c26feb0e146850322951a537bd21cfbbb3d0cfe0af0d2a7c9b7dcb2bb4d",
+  "code_sha256": "8aabb48442b4b177c6866d6dd127099e0c6f1a096505de824ca4885e561b71e1",
+  "pid": 26104
+}
